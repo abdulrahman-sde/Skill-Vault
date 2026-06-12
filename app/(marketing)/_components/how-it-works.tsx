@@ -41,7 +41,7 @@ function ChevronArrow() {
   );
 }
 
-export default function LandingHowItWorks() {
+export default function HowItWorks() {
   return (
     <section className="nexto-section pt-[60px]" id="how-it-works">
       <div className="nexto-wrap">
@@ -73,9 +73,6 @@ export default function LandingHowItWorks() {
               </div>
 
               <div className="nexto-card nexto-process-card">
-                <span className="nexto-icon nexto-gradient-text text-[34px] leading-none">
-                  {s.icon}
-                </span>
                 <h4 className="text-[17px] font-semibold tracking-[-0.3px] text-[#0f0f0f] mt-3">
                   {s.title}
                 </h4>

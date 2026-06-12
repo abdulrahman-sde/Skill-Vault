@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 function ChevronArrow() {
   return (
     <svg width="12" height="12" viewBox="0 0 24 24" fill="none">
@@ -13,62 +15,60 @@ function ChevronArrow() {
 }
 
 const avatars = [
-  { initials: "RM", style: { background: "linear-gradient(135deg,#F7B2FB,#786EF1)" } },
-  { initials: "JK", style: { background: "linear-gradient(135deg,#FFE9D6,#FF9A5E)" } },
-  { initials: "AT", style: { background: "linear-gradient(135deg,#DDF3FF,#5588FB)" } },
-  { initials: "+24", style: { background: "#0f0f0f", color: "#fff", fontSize: 11 } },
+  {
+    initials: "WR",
+    style: { background: "linear-gradient(135deg,#F7B2FB,#786EF1)" },
+  },
+  {
+    initials: "MK",
+    style: { background: "linear-gradient(135deg,#FFE9D6,#FF9A5E)" },
+  },
+  {
+    initials: "DV",
+    style: { background: "linear-gradient(135deg,#DDF3FF,#5588FB)" },
+  },
+  {
+    initials: "+12",
+    style: { background: "#0f0f0f", color: "#fff", fontSize: 11 },
+  },
 ];
 
 export default function Hero() {
   return (
-    <section className="flex flex-col items-center justify-center text-center relative min-h-[calc(100vh-84px)] px-5 pt-10 pb-[60px]">
+    <section className="flex flex-col items-center justify-center text-center relative min-h-[calc(100vh-84px)] px-5 pt-10 pb-[20px]">
       <div className="max-w-[700px] w-full flex flex-col items-center">
-        <p className="text-[15px] text-[#888] font-normal mb-[14px]">
-          A studio for curious teams · est. 2019
+        <p className="text-[15px] text-[#888] font-normal mb-[11px] bg-accent px-4 py-[1px] rounded-full">
+          Curated Claude skills
         </p>
 
         <div className="relative inline-block mb-[18px]">
-          <span className="nexto-gradient-text nexto-icon nexto-float-cloud absolute">
-            cloud
-          </span>
-          <span className="nexto-gradient-text nexto-icon nexto-float-star absolute">
-            favorite
-          </span>
           <h1 className="text-[clamp(34px,5vw,52px)] font-medium tracking-[-1.5px] leading-[1.08] text-[#0f0f0f]">
-            Big ideas, made
+            Discover the right
             <br />
-            small enough to ship.
+            <span className="nexto-gradient-text">skill</span> for the job.
           </h1>
         </div>
 
         <p className="text-[14px] text-[#888] leading-[1.7] max-w-[470px] mx-auto mb-7">
-          We partner with founders and product teams on{" "}
+          A curated directory of hand-picked, tested Claude skills. Skip the
+          noise — find exactly what you need,{" "}
           <span className="inline-flex items-center bg-[#E0E2E7] text-[12.5px] font-semibold px-3 py-[2px] rounded-[6px] text-[#3a3a3a]">
-            brand
-          </span>
-          , product and engineering — turning fuzzy bets into shipped work that earns its keep, in{" "}
+            installed
+          </span>{" "}
+          in seconds, not{" "}
           <span className="inline-flex items-center bg-[#E0E2E7] text-[12.5px] font-semibold px-3 py-[2px] rounded-[6px] text-[#3a3a3a]">
-            weeks
-          </span>
-          , not quarters.
+            hours
+          </span>{" "}
+          of evaluation.
         </p>
 
         <div className="flex items-center gap-[18px] flex-wrap justify-center mb-9">
-          <a href="#contact" className="nexto-pill-dark lg">
+          <Link href="/skills" className="nexto-pill-dark lg">
             <span className="nexto-arrow-circ lg">
               <ChevronArrow />
             </span>
-            Start a project
-          </a>
-          <a
-            href="#showcase"
-            className="inline-flex items-center gap-[10px] text-[14px] font-medium text-[#1a1a1a] hover:opacity-70 transition-opacity"
-          >
-            <span className="nexto-icon w-[30px] h-[30px] rounded-full bg-white border border-black/8 inline-flex items-center justify-center text-[18px] text-[#111] shadow-[0_2px_10px_rgba(0,0,0,0.05)]">
-              play_arrow
-            </span>
-            See our work
-          </a>
+            Browse all skills
+          </Link>
         </div>
 
         <div className="inline-flex items-center gap-[14px] rounded-[40px] px-[18px] py-[6px] pl-[6px] bg-white/55 border border-black/5 backdrop-blur-[8px]">
@@ -85,10 +85,10 @@ export default function Hero() {
           </div>
           <div className="flex flex-col leading-[1.3]">
             <strong className="text-[12.5px] font-semibold text-[#0f0f0f]">
-              86 projects shipped
+              12 curated skills published
             </strong>
             <span className="text-[11.5px] text-[#888]">
-              for teams like Halcyon, Sundae &amp; Folio.
+              Used by writers, developers, and operators.
             </span>
           </div>
         </div>

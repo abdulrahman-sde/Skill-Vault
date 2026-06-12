@@ -12,7 +12,7 @@ export default function SkillCard({ skill }: { skill: Skill }) {
         </span>
       </div>
 
-      <p className="text-[13px] text-[#888] leading-[1.5] mt-1">
+      <p className="text-[13px] text-secondary leading-normal mt-1">
         {skill.description}
       </p>
 
